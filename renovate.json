@@ -2,10 +2,10 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended",
-    ":dependencyDashboard",
     ":semanticCommits",
     "schedule:weekly"
   ],
+  "dependencyDashboard": false,
   "lockFileMaintenance": {
     "enabled": true
   }
