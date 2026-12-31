@@ -17,8 +17,8 @@ dependencies = [
     "captum>=0.9",
     "matplotlib>=3.10",
     "numpy>=2",
-    "pillow>=11",
-    "pyarrow>=18",
+    "pillow>=13.0",
+    "pyarrow>=27.0",
     "torch>=2.6",
     "torchvision>=0.21",
 ]
@@ -35,12 +35,13 @@ dev = [
     "basedpyright>=1.29",
     "commitizen>=4",
     "lefthook>=2.1",
+    "pyarrow-stubs>=26.0.1.20261224",
     "pytest>=8",
     "ruff>=0.14",
 ]
 
 [build-system]
-requires = ["uv_build>=0.11,<0.12"]
+requires = ["uv_build>=0.11,<0.15"]
 build-backend = "uv_build"
 
 [[tool.uv.index]]
