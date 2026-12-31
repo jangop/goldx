@@ -341,6 +341,7 @@ dev = [
     { name = "basedpyright" },
     { name = "commitizen" },
     { name = "lefthook" },
+    { name = "pyarrow-stubs" },
     { name = "pytest" },
     { name = "ruff" },
 ]
@@ -361,6 +362,7 @@ dev = [
     { name = "basedpyright", specifier = ">=1.29" },
     { name = "commitizen", specifier = ">=4" },
     { name = "lefthook", specifier = ">=2.1" },
+    { name = "pyarrow-stubs", specifier = ">=26.0.1.20261224" },
     { name = "pytest", specifier = ">=8" },
     { name = "ruff", specifier = ">=0.14" },
 ]
@@ -797,6 +799,18 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/94/28/ec6b05a314a90c41c1113e1fbd64b4ea35d1dd17f0284ebd1384dbc7aca8/pyarrow-27.0.0-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:d5885b31f436326d7ae6f023d78fd8be08be547d07d56362e530bc3e57059baf", size = 63642338, upload-time = "2026-12-21T10:01:46.074Z" },
     { url = "https://files.pythonhosted.org/packages/37/90/04260edd988ffbb8bc0a514c62ea272a0a575886922ee2ada06f09a63097/pyarrow-27.0.0-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:4e11bb7f76a321f25322f57f723384a4442ee19ca9bb07636ff722bdff282109", size = 66466896, upload-time = "2026-12-21T10:01:51.402Z" },
     { url = "https://files.pythonhosted.org/packages/ef/b4/fc538e5589616d1116377ca664b0874cfcef8df4320db552dbe0febf8044/pyarrow-27.0.0-cp315-cp315t-win_amd64.whl", hash = "sha256:0454ecb883d0d86d8c3292c59c10d1db19d6e360851a8fcfb41d96f16a2dbbea", size = 30940915, upload-time = "2026-12-21T10:01:55.535Z" },
+]
+
+[[package]]
+name = "pyarrow-stubs"
+version = "26.0.1.20261224"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "pyarrow" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d5/30/53ac67181b1bb1db6acf8894ddb02bdbcf7b5b06ef696b3d56129c02c661/pyarrow_stubs-26.0.1.20261224.tar.gz", hash = "sha256:791e4e43d5ae90a3a80e14a5f2d0d1384755b0a1fd894e5f0d698422573b9e4f", size = 390392, upload-time = "2026-12-24T03:30:17.893Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bd/fb/5006dd79efd447ef7959878f0953ad3b95cdcefd1fcb35dc91793da2f0b9/pyarrow_stubs-26.0.1.20261224-py3-none-any.whl", hash = "sha256:41226273ab61c43bf88f2a4a6b73224d6017362a8e2cd8d68e39e57b25a1552c", size = 253021, upload-time = "2026-12-24T03:30:16.868Z" },
 ]
 
 [[package]]
